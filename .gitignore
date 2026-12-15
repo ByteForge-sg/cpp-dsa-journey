@@ -1,0 +1,15 @@
+# Compiled binaries
+*.out
+*.o
+*.exe
+a.out
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
