@@ -1,35 +1,31 @@
 # C++ & DSA Journey
 
-A structured journey from C++ fundamentals to advanced
+A focused journey from C++ revision to advanced
 Data Structures and Algorithms.
 
-## Learning Roadmap
+## Roadmap
 
-- [x] Repository initialized
-- [ ] C++ Fundamentals
-- [ ] Functions and Control Flow
-- [ ] Arrays, Strings and Pointers
-- [ ] Object-Oriented Programming
+- [ ] C++ Quick Revision
 - [ ] C++ STL
 - [ ] Time and Space Complexity
-- [ ] Arrays and Strings
-- [ ] Binary Search and Sorting
+- [ ] Arrays
+- [ ] Strings
+- [ ] Binary Search
+- [ ] Sorting
 - [ ] Recursion and Backtracking
 - [ ] Linked Lists
 - [ ] Stacks and Queues
 - [ ] Hashing
-- [ ] Trees and Heaps
+- [ ] Trees
+- [ ] Heaps
 - [ ] Graphs
 - [ ] Dynamic Programming
 
 ## Language
-C++
+C++17
 
-## Practice Philosophy
-
-- Understand before implementing.
-- Write solutions independently.
-- Analyze time and space complexity.
-- Document mistakes and improvements.
-- Maintain consistent progress.
-
+## Approach
+- Independent implementation
+- Complexity analysis
+- Problem-solving practice
+- Consistent documentation
